@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
     
-    <!-- Noticia Principal: Previa Fecha 3 Grupo B (Millonarios vs América de Cali) -->
+    <!-- Noticia Principal: Balance de mitad de cuadrangulares Grupo B -->
     <url>
         <loc>https://www.eldesmarquedelfutbol.com/noticias.html</loc>
         <news:news>
@@ -10,12 +10,12 @@
                 <news:name>El Desmarque del Fútbol</news:name>
                 <news:language>es</news:language>
             </news:publication>
-            <news:publication_date>2026-11-26T23:39:00Z</news:publication_date>
-            <news:title>Choque de líderes en El Campín: Millonarios habilita boletería para la batalla clave frente a América de Cali</news:title>
+            <news:publication_date>2026-11-30T23:21:00Z</news:publication_date>
+            <news:title>Balance de mitad de cuadrangulares: el Grupo B queda al rojo vivo tras los empates de la Fecha 3 y comienza la vuelta</news:title>
         </news:news>
     </url>
 
-    <!-- Noticia 2: Designaciones arbitrales Fecha 3 Cuadrangulares -->
+    <!-- Noticia 2: Reclasificación 2026 y lucha por torneos internacionales -->
     <url>
         <loc>https://www.eldesmarquedelfutbol.com/noticias.html</loc>
         <news:news>
@@ -23,12 +23,25 @@
                 <news:name>El Desmarque del Fútbol</news:name>
                 <news:language>es</news:language>
             </news:publication>
-            <news:publication_date>2026-11-26T23:39:00Z</news:publication_date>
-            <news:title>Jueces confirmados para la tercera fecha de los cuadrangulares: así quedó el reparto arbitral</news:title>
+            <news:publication_date>2026-11-30T23:21:00Z</news:publication_date>
+            <news:title>Así se mueve la Tabla de Reclasificación 2026: Nacional lidera con comodidad y la lucha por torneos internacionales se aprieta</news:title>
         </news:news>
     </url>
 
-    <!-- Noticia 3: Sanción Dimayor a Atlético Nacional (William Tesillo) -->
+    <!-- Noticia 3: Criterios de desempate en cuadrangulares -->
+    <url>
+        <loc>https://www.eldesmarquedelfutbol.com/noticias.html</loc>
+        <news:news>
+            <news:publication>
+                <news:name>El Desmarque del Fútbol</news:name>
+                <news:language>es</news:language>
+            </news:publication>
+            <news:publication_date>2026-11-29T23:21:00Z</news:publication_date>
+            <news:title>Cómo se definen los empates en puntos en los cuadrangulares de la Liga BetPlay: punto invisible y criterios oficiales</news:title>
+        </news:news>
+    </url>
+
+    <!-- Noticia 4: Archivo de sanción Dimayor y previa Fecha 3 -->
     <url>
         <loc>https://www.eldesmarquedelfutbol.com/noticias.html</loc>
         <news:news>
@@ -37,7 +50,7 @@
                 <news:language>es</news:language>
             </news:publication>
             <news:publication_date>2026-11-26T23:39:00Z</news:publication_date>
-            <news:title>Sanción de Dimayor golpea a Atlético Nacional: pierde a su referente defensivo para visitar a Santa Fe</news:title>
+            <news:title>Sanción de Dimayor y bajas sensibles que marcaron la preparación de la Fecha 3 en Bogotá</news:title>
         </news:news>
     </url>
 
