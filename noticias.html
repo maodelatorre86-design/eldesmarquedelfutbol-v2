@@ -1,19 +1,59 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+    <!-- Google tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-GMN94FGG5B"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-GMN94FGG5B');
+    </script>
+
+    <!-- Google AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4287052663928434"
+     crossorigin="anonymous"></script>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Noticias y Actualidad - El Desmarque del Fútbol</title>
-    <meta name="description" content="Últimas noticias, actualidad, cuentas de clasificación y novedades de la Liga BetPlay en El Desmarque del Fútbol.">
-    
+    <title>Noticias, Crónicas y Análisis de la Liga BetPlay - El Desmarque del Fútbol</title>
+    <meta name="description" content="Crónicas, análisis táctico, cuentas de clasificación, tabla de reclasificación y actualidad de los cuadrangulares de la Liga BetPlay II-2026 en El Desmarque del Fútbol.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://eldesmarquedelfutbol.com/noticias.html">
+
+    <!-- Open Graph -->
+    <meta property="og:site_name" content="El Desmarque del Fútbol">
+    <meta property="og:title" content="Noticias y Análisis de la Liga BetPlay - El Desmarque del Fútbol">
+    <meta property="og:description" content="Cobertura editorial, crónicas de jornada, cuentas de cuadrangulares y análisis del fútbol profesional colombiano.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://eldesmarquedelfutbol.com/noticias.html">
+    <meta property="og:image" content="https://eldesmarquedelfutbol.com/assets/img/El%20Desmarque%20del%20F%C3%BAtbol.png">
+
     <!-- FAVICON -->
     <link rel="icon" type="image/png" href="assets/img/El%20Desmarque%20del%20F%C3%BAtbol.png">
 
     <!-- Preconexiones y Estilos -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+    <!-- Datos Estructurados -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Centro de Noticias y Análisis - El Desmarque del Fútbol",
+      "url": "https://eldesmarquedelfutbol.com/noticias.html",
+      "inLanguage": "es-CO",
+      "description": "Artículos editoriales, análisis de cuadrangulares, reclasificación y actualidad del fútbol colombiano.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "El Desmarque del Fútbol",
+        "url": "https://eldesmarquedelfutbol.com/"
+      }
+    }
+    </script>
 </head>
 <body class="bg-dark text-white">
 
@@ -26,14 +66,14 @@
                     🔴 Liga BetPlay En Vivo
                 </span>
             </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir navegación">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="menu">
                 <ul class="navbar-nav ms-auto align-items-lg-center gap-2">
                     <li class="nav-item"><a class="nav-link" href="index.html#inicio">Inicio</a></li>
                     <li class="nav-item"><a class="nav-link active text-danger fw-bold" href="noticias.html">Noticias</a></li>
-                    <li class="nav-item"><a class="nav-link" href="index.html#replays">Replays</a></li>
+                    <li class="nav-item"><a class="nav-link" href="replays.html">Replays</a></li>
                     <li class="nav-item">
                         <a class="nav-link text-danger fw-bold bg-danger bg-opacity-10 rounded px-3 border border-danger" href="index.html#transmision">
                             🔴 EN VIVO
@@ -41,11 +81,11 @@
                     </li>
                     <li class="nav-item">
                         <a class="nav-link text-warning fw-bold bg-warning bg-opacity-10 rounded px-3 border border-warning" href="index.html#audio-envivo">
-                            📻 Audio en Vivo
+                            📻 Radio en Vivo
                         </a>
                     </li>
-                    <li class="nav-item"><a class="nav-link" href="index.html#posiciones">Tabla</a></li>
-                    <li class="nav-item"><a class="nav-link" href="index.html#calendario">Calendario</a></li>
+                    <li class="nav-item"><a class="nav-link" href="posiciones.html">Tabla</a></li>
+                    <li class="nav-item"><a class="nav-link" href="calendario.html">Calendario</a></li>
                     <li class="nav-item"><a class="nav-link" href="index.html#patrocinadores">Patrocinadores</a></li>
                     <li class="nav-item"><a class="nav-link" href="index.html#contacto">Contacto</a></li>
                 </ul>
@@ -56,10 +96,10 @@
     <!-- ENCABEZADO DE LA SECCIÓN -->
     <header class="py-5 bg-black border-bottom border-secondary text-center">
         <div class="container">
-            <span class="badge bg-danger fs-6 mb-2">ACTUALIDAD DEPORTIVA</span>
-            <h1 class="display-4 fw-bold text-white">Centro de Noticias</h1>
-            <p class="text-white-50 lead mx-auto" style="max-width: 600px;">
-                Toda la información al rojo vivo: previa de la fecha, cuentas, estadísticas y el pulso del FPC.
+            <span class="badge bg-danger fs-6 mb-2">REDACCIÓN Y ANÁLISIS · FPC</span>
+            <h1 class="display-4 fw-bold text-white">Centro de Noticias y Crónicas</h1>
+            <p class="text-white-50 lead mx-auto" style="max-width: 720px;">
+                Informes editoriales, lectura táctica de los cuadrangulares semifinales, cuentas de reclasificación y seguimiento detallado de la Liga BetPlay II-2026.
             </p>
         </div>
     </header>
@@ -68,155 +108,121 @@
     <main class="container py-5">
         <div class="row g-4">
 
-           <!-- NOTICIA 1: PREVIA PRINCIPAL (MILLONARIOS VS AMÉRICA DE CALI) -->
-            <div class="col-md-12">
+            <!-- NOTICIA PRINCIPAL: PANORAMA TRAS LA FECHA 3 DE CUADRANGULARES -->
+            <div class="col-12">
                 <article class="card bg-black text-white border-danger h-100 shadow-lg">
-                    <div class="card-body p-4 d-flex flex-column">
+                    <div class="card-body p-4 p-md-5 d-flex flex-column">
                         <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
-                            <span class="badge bg-danger fs-6">🔴 PRÓXIMA TRANSMISIÓN · LIGA BETPLAY</span>
-                            <small class="text-warning fw-bold">Jueves, 26 de Noviembre de 2026</small>
+                            <span class="badge bg-danger fs-6">🔥 ANÁLISIS DE JORNADA · LIGA BETPLAY II-2026</span>
+                            <small class="text-warning fw-bold">Lunes, 30 de Noviembre de 2026</small>
                         </div>
-                        <h2 class="card-title h3 fw-bold text-warning mb-3">Choque de líderes en El Campín: Millonarios habilita boletería para la batalla clave frente a América de Cali</h2>
+                        <h2 class="card-title h3 fw-bold text-warning mb-3">Balance de mitad de cuadrangulares: el Grupo B queda al rojo vivo tras los empates de la Fecha 3 y comienza la vuelta</h2>
                         <p class="card-text text-white-50 lead mb-3">
-                            El Grupo B de los cuadrangulares semifinales vive un mano a mano de alto voltaje. Con ambos equipos igualados en cuatro unidades, Millonarios y América de Cali se citarán este viernes 27 de noviembre en Bogotá por la tercera fecha de la fase semifinal, un duelo directo que definirá al puntero en solitario de la zona.
+                            Concluida la primera vuelta de los cuadrangulares semifinales en el Grupo B, la tabla mantiene un equilibrio máximo. Los empates registrados en la tercera jornada dejaron a Millonarios F.C. y América de Cali igualados en lo más alto con cinco puntos, mientras Deportivo Cali y Atlético Bucaramanga suman dos unidades y conservan opciones matemáticas de cara a las tres fechas decisivas.
                         </p>
                         <p class="card-text text-white-50 mb-3">
-                            Tras exhibir su poderío ofensivo con una contundente goleada sobre Atlético Bucaramanga, el conjunto 'Embajador' afrontará su segundo compromiso consecutivo en casa con el objetivo de aprovechar el impulso de su público y desplazar a los 'Escarlatas', quienes actualmente conservan la cima gracias al punto invisible ganado en la fase regular. Para el elenco dirigido por David González, el reto será sostener esa posición de privilegio en territorio capitalino.
+                            En el estadio Nemesio Camacho El Campín, Millonarios y América protagonizaron un duelo cerrado que terminó sin goles, resultado que sostiene al conjunto azul en la primera casilla por diferencia de gol (+3 frente a +1 de los escarlatas), aunque bajo la permanente amenaza de la ventaja deportiva obtenida por América en la fase todos contra todos. En paralelo, el 1-1 entre Deportivo Cali y Atlético Bucaramanga en Palmaseca impidió que alguno de los dos diera el salto directo a la pelea por el liderato, obligándolos a buscar victorias en la cuarta fecha para no quedar rezagados.
                         </p>
 
-                        <h3 class="h5 fw-bold text-white mt-2 mb-2">Guía para asistir al partido</h3>
+                        <h3 class="h5 fw-bold text-white mt-2 mb-2">Claves tácticas y matemáticas para la segunda vuelta</h3>
                         <p class="card-text text-white-50 mb-2">
-                            Con el propósito de asegurar un lleno total en el estadio Nemesio Camacho El Campín, la institución albiazul abrió oficialmente la comercialización de entradas sueltas para este compromiso estelar:
+                            A partir de la cuarta jornada se invierten las localías de la tercera fecha, un factor determinante en el rendimiento de los cuatro clubes del Grupo B:
                         </p>
                         <ul class="text-white-50 mb-3">
-                            <li class="mb-2"><strong class="text-white">Fecha y hora:</strong> Viernes 27 de noviembre, a partir de las 8:40 p. m.</li>
-                            <li class="mb-2"><strong class="text-white">Escenario:</strong> Estadio Nemesio Camacho El Campín (Bogotá).</li>
-                            <li class="mb-0"><strong class="text-white">Canal de venta:</strong> Las entradas individuales ya se encuentran disponibles a través de la plataforma oficial <a href="https://entradasmillonarios.com" target="_blank" rel="noopener noreferrer" class="text-warning fw-bold text-decoration-underline">entradasmillonarios.com</a>, sitio en el que los seguidores podrán verificar precios, localidades habilitadas y términos de adquisición.</li>
+                            <li class="mb-2"><strong class="text-white">El pulso directo en Cali:</strong> América recibirá a Millonarios en el estadio Pascual Guerrero con la posibilidad de asumir el liderato en solitario si logra romper la solidez defensiva capitalina.</li>
+                            <li class="mb-2"><strong class="text-white">Último tren para verdiblancos y leopardos:</strong> El cruce entre Atlético Bucaramanga y Deportivo Cali en el estadio Américo Montanini funcionará prácticamente como una final anticipada: el ganador seguirá en carrera por el cupo, mientras que una nueva igualdad favorecerá directamente a bogotanos y vallecaucanos rojos.</li>
+                            <li class="mb-0"><strong class="text-white">Margen de error mínimo en el Grupo A:</strong> La segunda mitad de los cuadrangulares exige eficacia en condición de local y capacidad para sumar fuera de casa, especialmente en grupos donde las diferencias entre el primero y el segundo se resuelven por detalles mínimos.</li>
                         </ul>
 
                         <p class="card-text text-white-50 mb-4">
-                            De esta manera, el cuadro bogotano apuesta por el respaldo masivo de su afición para encaminar su clasificación hacia la gran final del fútbol profesional colombiano. Sigue la narración y el análisis en vivo a través de <a href="index.html#transmision" class="text-danger fw-bold text-decoration-underline">El Desmarque del Fútbol</a> en Kick (<a href="https://kick.com/eldesmarquedelfutbol" target="_blank" rel="noopener noreferrer" class="text-warning fw-bold text-decoration-none">eldesmarquedelfutbol</a>) y TikTok (<a href="https://www.tiktok.com/@eldesmarquedelfutbol1" target="_blank" rel="noopener noreferrer" class="text-warning fw-bold text-decoration-none">@eldesmarquedelfutbol1</a>).
+                            En <strong class="text-white">El Desmarque del Fútbol</strong> acompañamos cada jornada con previa editorial, datos actualizados en nuestra <a href="posiciones.html" class="text-info fw-bold text-decoration-underline">tabla de posiciones</a>, horarios completos en el <a href="calendario.html" class="text-info fw-bold text-decoration-underline">calendario oficial</a> y relatos en directo a través de <a href="index.html#transmision" class="text-danger fw-bold text-decoration-underline">nuestra señal en vivo</a> y la <a href="index.html#audio-envivo" class="text-warning fw-bold text-decoration-underline">radio en segundo plano</a>.
                         </p>
 
-                        <div class="mt-auto pt-2">
-                            <a href="index.html#transmision" class="btn btn-danger fw-bold px-4">Ir a la Transmisión En Vivo</a>
+                        <div class="mt-auto pt-2 d-flex flex-wrap gap-2">
+                            <a href="posiciones.html" class="btn btn-outline-warning fw-bold px-4">Ver Tabla de Posiciones</a>
+                            <a href="index.html#transmision" class="btn btn-danger fw-bold px-4">Ir a la Señal en Vivo</a>
                         </div>
                     </div>
                 </article>
             </div>
 
-            <!-- NOTICIA 2: DESIGNACIONES ARBITRALES FECHA 3 CUADRANGULARES LIGA BETPLAY -->
-            <div class="col-md-6 col-lg-6">
+            <!-- NOTICIA 2: ANÁLISIS DE LA RECLASIFICACIÓN 2026 -->
+            <div class="col-md-6">
                 <article class="card bg-black text-white border-secondary h-100 shadow-lg">
-                    <div class="card-body d-flex flex-column">
+                    <div class="card-body p-4 d-flex flex-column">
                         <div class="d-flex justify-content-between align-items-center mb-2">
-                            <span class="badge bg-warning text-dark fw-bold">LIGA BETPLAY · ARBITRAJE</span>
-                            <small class="text-white-50">26 de noviembre de 2026</small>
+                            <span class="badge bg-warning text-dark fw-bold">RECLASIFICACIÓN 2026 · CUPOS CONMEBOL</span>
+                            <small class="text-white-50">30 de noviembre de 2026</small>
                         </div>
-                        <h3 class="card-title h5 fw-bold text-warning mb-2">Jueces confirmados para la tercera fecha de los cuadrangulares: así quedó el reparto arbitral</h3>
+                        <h2 class="card-title h5 fw-bold text-warning mb-3">Así se mueve la Tabla de Reclasificación 2026: Nacional lidera con comodidad y la lucha por torneos internacionales se aprieta</h2>
                         <p class="card-text text-white-50 small mb-2">
-                            La Comisión Arbitral reveló los nombres de los colegiados encargados de dirigir la tercera jornada de las semifinales de la Liga BetPlay, una programación escalonada entre viernes y domingo que concentrará sus principales focos de atención en la capital del país.
+                            Más allá de la disputa directa por la estrella de fin de año, la <strong class="text-white">Tabla de Reclasificación 2026</strong> concentra buena parte de la atención de clubes e hinchas, ya que define los tiquetes anuales a la Copa Conmebol Libertadores y a la Copa Conmebol Sudamericana para la temporada 2027.
                         </p>
-                        <p class="card-text text-white-50 small mb-1">
-                            <strong class="text-white d-block mb-1">Los platos fuertes en Bogotá ya tienen jueces:</strong>
-                            Los dos compromisos de mayor impacto en la lucha por los cupos a la final se disputarán en el estadio El Campín y contarán con árbitros de amplia experiencia en instancias definitivas:
+                        <p class="card-text text-white-50 small mb-2">
+                            Con 46 partidos disputados en el acumulado del año, <strong class="text-white">Atlético Nacional</strong> encabeza la clasificación general con <strong class="text-warning">99 puntos</strong> y una diferencia de gol de +50, sacando una ventaja de 24 unidades sobre su inmediato perseguidor, <strong class="text-white">América de Cali</strong> (75 puntos en 43 encuentros), seguido muy de cerca por <strong class="text-white">Independiente Santa Fe</strong> (72 puntos en 44 presentaciones).
+                        </p>
+                        <p class="card-text text-white-50 small mb-3">
+                            En la zona media-alta, apenas seis puntos separan al cuarto del décimo lugar: <strong class="text-white">Junior F.C.</strong> (66), <strong class="text-white">Deportivo Cali</strong> (64), <strong class="text-white">Deportes Tolima</strong> (64), <strong class="text-white">Once Caldas DAF</strong> (63), <strong class="text-white">Millonarios F.C.</strong> (61), <strong class="text-white">Independiente Medellín</strong> (61) y <strong class="text-white">Atlético Bucaramanga</strong> (60). Cada unidad sumada en las tres fechas restantes de los cuadrangulares puede significar el acceso a competición continental o quedar por fuera de los puestos de privilegio.
+                        </p>
+                        <div class="mt-auto">
+                            <a href="posiciones.html" class="btn btn-sm btn-outline-light fw-bold">Consultar Reclasificación Completa</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- NOTICIA 3: GUÍA DE REGLAMENTO Y CRITERIOS DE DESEMPATE -->
+            <div class="col-md-6">
+                <article class="card bg-black text-white border-secondary h-100 shadow-lg">
+                    <div class="card-body p-4 d-flex flex-column">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <span class="badge bg-info text-dark fw-bold">GUÍA DEL TORNEO · REGLAMENTO</span>
+                            <small class="text-white-50">29 de noviembre de 2026</small>
+                        </div>
+                        <h2 class="card-title h5 fw-bold text-warning mb-3">Cómo se definen los empates en puntos en los cuadrangulares de la Liga BetPlay: punto invisible y criterios oficiales</h2>
+                        <p class="card-text text-white-50 small mb-2">
+                            Cuando dos o más equipos terminan igualados en puntos dentro de un cuadrangular semifinal de la <strong class="text-white">Liga BetPlay Dimayor</strong>, el reglamento establece un orden estricto de desempate que suele resultar decisivo en las últimas jornadas.
                         </p>
                         <ul class="text-white-50 small mb-3 ps-3">
-                            <li class="mb-1"><strong class="text-white">Millonarios vs. América de Cali:</strong> En el duelo directo por la cima del grupo este viernes a las 8:40 p. m., el central bolivarense <strong class="text-warning">Carlos Ortega</strong> llevará las riendas del encuentro en el terreno de juego, mientras que <strong class="text-white">Nicolás Gallo</strong> estará al frente del sistema VAR.</li>
-                            <li class="mb-0"><strong class="text-white">Independiente Santa Fe vs. Atlético Nacional:</strong> Para el choque estelar del sábado en Bogotá (7:30 p. m.), el encargado de impartir justicia será el atlanticense <strong class="text-warning">Bismarks Santiago</strong>.</li>
+                            <li class="mb-1"><strong class="text-white">1. Ventaja deportiva (Punto invisible):</strong> Aplica exclusivamente para los clubes que ocuparon el primer y segundo puesto en la fase todos contra todos (cabezas de serie de cada grupo). Si igualan en puntos con otro rival al cierre de las seis fechas, clasifican automáticamente sin importar la diferencia de gol.</li>
+                            <li class="mb-1"><strong class="text-white">2. Diferencia de gol en cuadrangulares:</strong> Entre equipos sin ventaja deportiva, prevalece quien tenga mejor saldo entre goles a favor y goles en contra durante la fase semifinal.</li>
+                            <li class="mb-1"><strong class="text-white">3. Mayor cantidad de goles a favor:</strong> Si persiste la igualdad, avanza el equipo con más anotaciones convertidas en el cuadrangular.</li>
+                            <li class="mb-0"><strong class="text-white">4. Goles como visitante y juego limpio:</strong> En última instancia se evalúan los goles anotados fuera de casa, el menor número de tarjetas amarillas y rojas y, de mantenerse el empate, un sorteo oficial.</li>
                         </ul>
-                        <div class="card-text text-white-50 small flex-grow-1">
-                            <strong class="text-white d-block mb-1">Programación completa de la Jornada 3</strong>
-                            <p class="mb-2">Además de los dos duelos capitalinos, la fecha se abrirá en territorio vallecaucano y cerrará el fin de semana en Antioquia:</p>
-                            <div class="table-responsive">
-                                <table class="table table-dark table-sm table-bordered border-secondary align-middle mb-0">
-                                    <thead class="table-secondary text-dark">
-                                        <tr>
-                                            <th class="ps-2">Día</th>
-                                            <th>Hora</th>
-                                            <th>Partido</th>
-                                            <th>Detalles destacados</th>
-                                        </tr>
-                                    </thead>
-                                    <tbody>
-                                        <tr>
-                                            <td class="ps-2 fw-bold text-white">Viernes</td>
-                                            <td class="text-warning fw-bold">6:35 p. m.</td>
-                                            <td class="text-white">Deportivo Cali vs. Atlético Bucaramanga</td>
-                                            <td>Abre la actividad de la jornada.</td>
-                                        </tr>
-                                        <tr>
-                                            <td class="ps-2 fw-bold text-white">Viernes</td>
-                                            <td class="text-warning fw-bold">8:40 p. m.</td>
-                                            <td class="text-white">Millonarios vs. América de Cali</td>
-                                            <td>Central: Carlos Ortega / VAR: Nicolás Gallo.</td>
-                                        </tr>
-                                        <tr>
-                                            <td class="ps-2 fw-bold text-white">Sábado</td>
-                                            <td class="text-warning fw-bold">7:30 p. m.</td>
-                                            <td class="text-white">Independiente Santa Fe vs. Atlético Nacional</td>
-                                            <td>Central: Bismarks Santiago.</td>
-                                        </tr>
-                                        <tr>
-                                            <td class="ps-2 fw-bold text-white">Domingo</td>
-                                            <td class="text-warning fw-bold">6:30 p. m.</td>
-                                            <td class="text-white">Independiente Medellín vs. Once Caldas</td>
-                                            <td>Cierra la fecha 3 de los cuadrangulares.</td>
-                                        </tr>
-                                    </tbody>
-                                </table>
-                            </div>
+                        <div class="mt-auto">
+                            <a href="calendario.html" class="btn btn-sm btn-outline-light fw-bold">Ver Próximos Partidos</a>
                         </div>
                     </div>
                 </article>
             </div>
 
-            <!-- NOTICIA 3: SANCIÓN DE DIMAYOR A ATLÉTICO NACIONAL (WILLIAM TESILLO) -->
-            <div class="col-md-6 col-lg-6">
+            <!-- NOTICIA 4: SANCIÓN DE DIMAYOR A ATLÉTICO NACIONAL (ARCHIVO DE JORNADA 3) -->
+            <div class="col-md-12">
                 <article class="card bg-black text-white border-secondary h-100 shadow-lg">
-                    <div class="card-body d-flex flex-column">
-                        <div class="d-flex justify-content-between align-items-center mb-2">
-                            <span class="badge bg-danger">LIGA BETPLAY · DISCIPLINA</span>
+                    <div class="card-body p-4 d-flex flex-column">
+                        <div class="d-flex justify-content-between align-items-center mb-2 flex-wrap gap-2">
+                            <span class="badge bg-secondary">ARCHIVO · DISCIPLINA Y PREVIA FECHA 3</span>
                             <small class="text-white-50">26 de noviembre de 2026</small>
                         </div>
-                        <h3 class="card-title h5 fw-bold text-warning mb-2">Sanción de Dimayor golpea a Atlético Nacional: pierde a su referente defensivo para visitar a Santa Fe</h3>
+                        <h2 class="card-title h5 fw-bold text-warning mb-2">Sanción de Dimayor y bajas sensibles que marcaron la preparación de la Fecha 3 en Bogotá</h2>
                         <p class="card-text text-white-50 small mb-2">
-                            Tras dejar atrás las dudas del debut y escalar hasta el liderato del Grupo A luego de imponerse 3-1 sobre Independiente Medellín en el clásico antioqueño, Atlético Nacional recibió una noticia adversa de cara a su próximo examen en los cuadrangulares semifinales. El conjunto dirigido por Lucas González —que tomó un respiro anímico gracias a las anotaciones de William Tesillo, Elías Cabrera y Alfredo Morelos— deberá rearmar su zona posterior para el duelo clave en Bogotá.
+                            La tercera jornada de los cuadrangulares estuvo condicionada por determinaciones disciplinarias de la Dimayor y ajustes tácticos en los banquillos. En el caso de Atlético Nacional, el zaguero y capitán William Tesillo debió cumplir una fecha de suspensión por acumulación de cinco tarjetas amarillas tras el clásico antioqueño frente a Independiente Medellín, obligando al cuerpo técnico encabezado por Lucas González a replantear su estructura defensiva para la visita al estadio El Campín ante Independiente Santa Fe.
                         </p>
-
-                        <p class="card-text text-white-50 small mb-2">
-                            <strong class="text-white d-block mb-1">William Tesillo, baja obligada por acumulación de tarjetas:</strong>
-                            El capitán y voz de mando en la zaga verdolaga no podrá ser de la partida en el estadio El Campín. El defensor barranquillero llegó al límite de cinco amonestaciones acumuladas, infracción que, según el reglamento disciplinario de la Dimayor, acarrea automáticamente una jornada de suspensión. Sin jugadores convocados a selecciones nacionales que permitan habilitar al zaguero mediante el estatuto del jugador, Tesillo deberá cumplir su fecha de sanción este fin de semana y reaparecerá en la cuarta jornada, cuando ambos clubes vuelvan a medirse en el Atanasio Girardot.
+                        <p class="card-text text-white-50 small mb-0">
+                            De igual forma, la Comisión Arbitral designó a colegiados de primera línea para los compromisos capitalinos de la fecha —Carlos Ortega con Nicolás Gallo en el VAR para el empate sin goles entre Millonarios y América, y Bismarks Santiago para el cruce entre Santa Fe y Nacional—, ratificando la exigencia competitiva en la recta definitiva del semestre.
                         </p>
-
-                        <div class="card-text text-white-50 small mb-2">
-                            <strong class="text-white d-block mb-1">Ante esta ausencia sensible, Lucas González analiza alternativas para recomponer la defensa:</strong>
-                            <ul class="mb-2 ps-3">
-                                <li class="mb-1"><strong class="text-white">Línea de cuatro tradicional:</strong> El juvenil Néider Parra perfila como principal candidato para acompañar desde el arranque a Andrés Reyes o César Haydar.</li>
-                                <li class="mb-0"><strong class="text-white">Esquema con tres centrales:</strong> No se descarta que el cuerpo técnico apueste por alinear simultáneamente a Parra, Reyes y Haydar, respaldados por dos carrileros en las bandas.</li>
-                            </ul>
-                        </div>
-
-                        <div class="card-text text-white-50 small flex-grow-1">
-                            <strong class="text-white d-block mb-1">Un choque de alto voltaje en la capital:</strong>
-                            <p class="mb-2">
-                                El compromiso en Bogotá enfrenta a dos escuadras que llegan en alza tras la segunda fecha. Mientras el cuadro 'Cardenal' viene de propinarle un contundente 3-0 al Once Caldas —un rival al que Nacional no logró vencer en cuatro cruces recientes y que incluso lo eliminó en la Copa BetPlay—, el 'Rey de Copas' busca dar un golpe de autoridad fuera de casa para distanciarse en la cima del cuadrangular. En la antesala del viaje, el propio Lucas González reconoció la jerarquía del oponente: <em class="text-white">"Santa Fe es un excelente equipo; hicieron lo que no pudimos hacer en cuatro partidos contra Once Caldas. Vamos a buscar el resultado como nos exige la hinchada"</em>.
-                            </p>
-                            <ul class="mb-0 ps-3">
-                                <li class="mb-1"><strong class="text-white">Fecha y hora:</strong> Sábado 28 de noviembre, a las 7:30 p. m.</li>
-                                <li class="mb-0"><strong class="text-white">Estadio:</strong> Nemesio Camacho El Campín (Bogotá).</li>
-                            </ul>
-                        </div>
                     </div>
                 </article>
             </div>
+
+        </div>
     </main>
 
     <!-- FOOTER LEGAL -->
     <footer class="bg-black text-white text-center py-4 border-top border-secondary mt-5">
         <div class="container">
             <h4 class="fw-bold text-warning mb-2">El Desmarque del Fútbol</h4>
-            <p class="text-white-50 mb-3">La mejor cobertura deportiva con la pasión que siente el hincha.</p>
+            <p class="text-white-50 mb-3">Cobertura editorial, análisis y transmisiones deportivas del fútbol colombiano.</p>
             <div class="mb-3">
                 <a href="politica-de-privacidad.html" class="text-white-50 text-decoration-none small me-3">Política de Privacidad</a>
                 <span class="text-white-50">·</span>
