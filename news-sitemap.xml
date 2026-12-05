@@ -1,56 +1,56 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
-    
-    <!-- Noticia Principal: Previa Fecha 5 Grupo B (Bucaramanga vs Millonarios y Cali vs América) -->
+
+    <!-- Noticia Individual: Cali vs. América EN VIVO (Fecha 5 Grupo B) -->
     <url>
-        <loc>https://www.eldesmarquedelfutbol.com/noticias.html</loc>
+        <loc>https://eldesmarquedelfutbol.com/noticias/cali-vs-america-en-vivo-fecha-5-cuadrangulares-2026.html</loc>
         <news:news>
             <news:publication>
                 <news:name>El Desmarque del Fútbol</news:name>
                 <news:language>es</news:language>
             </news:publication>
-            <news:publication_date>2026-12-05T00:10:00Z</news:publication_date>
-            <news:title>Definición simultánea en el Grupo B: Millonarios busca sellar su boleto en Bucaramanga mientras Cali y América paralizan el Valle</news:title>
+            <news:publication_date>2026-12-04T20:58:00-05:00</news:publication_date>
+            <news:title>Cali vs. América EN VIVO: hora, previa y cómo ver el clásico de la Fecha 5</news:title>
         </news:news>
     </url>
 
-    <!-- Noticia 2: Previa Dominical Grupo A (Medellín vs Nacional y Once Caldas vs Santa Fe) -->
+    <!-- Noticia Individual: Bucaramanga vs. Millonarios EN VIVO (Fecha 5 Grupo B) -->
     <url>
-        <loc>https://www.eldesmarquedelfutbol.com/noticias.html</loc>
+        <loc>https://eldesmarquedelfutbol.com/noticias/bucaramanga-vs-millonarios-en-vivo-fecha-5-cuadrangulares-2026.html</loc>
         <news:news>
             <news:publication>
                 <news:name>El Desmarque del Fútbol</news:name>
                 <news:language>es</news:language>
             </news:publication>
-            <news:publication_date>2026-12-05T00:10:00Z</news:publication_date>
+            <news:publication_date>2026-12-04T20:12:00-05:00</news:publication_date>
+            <news:title>Bucaramanga vs. Millonarios EN VIVO: hora, previa y cómo ver la Fecha 5 de cuadrangulares</news:title>
+        </news:news>
+    </url>
+
+    <!-- Previa Dominical Grupo A (Medellín vs Nacional y Once Caldas vs Santa Fe) -->
+    <url>
+        <loc>https://eldesmarquedelfutbol.com/noticias.html</loc>
+        <news:news>
+            <news:publication>
+                <news:name>El Desmarque del Fútbol</news:name>
+                <news:language>es</news:language>
+            </news:publication>
+            <news:publication_date>2026-12-04T15:00:00-05:00</news:publication_date>
             <news:title>Grupo A al rojo vivo para el domingo: clásico paisa en el Atanasio y duelo de necesidad en Manizales a las 6:30 p. m.</news:title>
         </news:news>
     </url>
 
-    <!-- Noticia 3: Reclasificación 2026 y cupos a torneos Conmebol -->
+    <!-- Reclasificación 2026 y cupos a torneos Conmebol -->
     <url>
-        <loc>https://www.eldesmarquedelfutbol.com/noticias.html</loc>
+        <loc>https://eldesmarquedelfutbol.com/noticias.html</loc>
         <news:news>
             <news:publication>
                 <news:name>El Desmarque del Fútbol</news:name>
                 <news:language>es</news:language>
             </news:publication>
-            <news:publication_date>2026-12-05T00:10:00Z</news:publication_date>
+            <news:publication_date>2026-12-04T12:00:00-05:00</news:publication_date>
             <news:title>Así se mueve la Tabla de Reclasificación 2026: cada punto en las fechas 5 y 6 vale un boleto internacional</news:title>
-        </news:news>
-    </url>
-
-    <!-- Noticia 4: Balance Fecha 4 Grupo A -->
-    <url>
-        <loc>https://www.eldesmarquedelfutbol.com/noticias.html</loc>
-        <news:news>
-            <news:publication>
-                <news:name>El Desmarque del Fútbol</news:name>
-                <news:language>es</news:language>
-            </news:publication>
-            <news:publication_date>2026-12-03T23:30:00Z</news:publication_date>
-            <news:title>Once Caldas frenó al Medellín y Santa Fe resistió con Rodallega en el arco para rescatar un 1-1 ante Nacional</news:title>
         </news:news>
     </url>
 
