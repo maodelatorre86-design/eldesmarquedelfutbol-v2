@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
     
-    <!-- Noticia Principal: Previa Fecha 4 Grupo A (Atlético Nacional vs. Independiente Santa Fe) -->
+    <!-- Noticia Principal: Previa Fecha 5 Grupo B (Bucaramanga vs Millonarios y Cali vs América) -->
     <url>
         <loc>https://www.eldesmarquedelfutbol.com/noticias.html</loc>
         <news:news>
@@ -10,12 +10,12 @@
                 <news:name>El Desmarque del Fútbol</news:name>
                 <news:language>es</news:language>
             </news:publication>
-            <news:publication_date>2026-12-02T20:24:00Z</news:publication_date>
-            <news:title>Pulso directo en el Atanasio Girardot: Atlético Nacional recibe a Independiente Santa Fe con la cima del Grupo A en juego</news:title>
+            <news:publication_date>2026-12-05T00:10:00Z</news:publication_date>
+            <news:title>Definición simultánea en el Grupo B: Millonarios busca sellar su boleto en Bucaramanga mientras Cali y América paralizan el Valle</news:title>
         </news:news>
     </url>
 
-    <!-- Noticia 2: Crónica Fecha 4 Grupo B (América 0-1 Millonarios) -->
+    <!-- Noticia 2: Previa Dominical Grupo A (Medellín vs Nacional y Once Caldas vs Santa Fe) -->
     <url>
         <loc>https://www.eldesmarquedelfutbol.com/noticias.html</loc>
         <news:news>
@@ -23,12 +23,12 @@
                 <news:name>El Desmarque del Fútbol</news:name>
                 <news:language>es</news:language>
             </news:publication>
-            <news:publication_date>2026-12-02T20:24:00Z</news:publication_date>
-            <news:title>Golpe de autoridad en el Pascual Guerrero: Millonarios venció 1-0 a América y tomó el liderato solitario del Grupo B</news:title>
+            <news:publication_date>2026-12-05T00:10:00Z</news:publication_date>
+            <news:title>Grupo A al rojo vivo para el domingo: clásico paisa en el Atanasio y duelo de necesidad en Manizales a las 6:30 p. m.</news:title>
         </news:news>
     </url>
 
-    <!-- Noticia 3: Crónica Fecha 4 Grupo B (Atlético Bucaramanga 4-1 Deportivo Cali) -->
+    <!-- Noticia 3: Reclasificación 2026 y cupos a torneos Conmebol -->
     <url>
         <loc>https://www.eldesmarquedelfutbol.com/noticias.html</loc>
         <news:news>
@@ -36,12 +36,12 @@
                 <news:name>El Desmarque del Fútbol</news:name>
                 <news:language>es</news:language>
             </news:publication>
-            <news:publication_date>2026-12-02T20:24:00Z</news:publication_date>
-            <news:title>Atlético Bucaramanga goleó 4-1 a Deportivo Cali con triplete de Emerson Batalla y se metió de lleno en la pelea</news:title>
+            <news:publication_date>2026-12-05T00:10:00Z</news:publication_date>
+            <news:title>Así se mueve la Tabla de Reclasificación 2026: cada punto en las fechas 5 y 6 vale un boleto internacional</news:title>
         </news:news>
     </url>
 
-    <!-- Noticia 4: Reclasificación 2026 y cupos a torneos Conmebol -->
+    <!-- Noticia 4: Balance Fecha 4 Grupo A -->
     <url>
         <loc>https://www.eldesmarquedelfutbol.com/noticias.html</loc>
         <news:news>
@@ -49,8 +49,8 @@
                 <news:name>El Desmarque del Fútbol</news:name>
                 <news:language>es</news:language>
             </news:publication>
-            <news:publication_date>2026-12-01T23:21:00Z</news:publication_date>
-            <news:title>Así se mueve la Tabla de Reclasificación 2026: Nacional lidera con ventaja y la lucha por torneos Conmebol se aprieta</news:title>
+            <news:publication_date>2026-12-03T23:30:00Z</news:publication_date>
+            <news:title>Once Caldas frenó al Medellín y Santa Fe resistió con Rodallega en el arco para rescatar un 1-1 ante Nacional</news:title>
         </news:news>
     </url>
 
