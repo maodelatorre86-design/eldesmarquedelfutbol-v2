@@ -3,23 +3,39 @@
     <!-- Página Principal -->
     <url>
         <loc>https://www.eldesmarquedelfutbol.com/index.html</loc>
-        <lastmod>2026-12-04</lastmod>
+        <lastmod>2026-12-05</lastmod>
         <changefreq>always</changefreq>
         <priority>1.0</priority>
     </url>
-    
+
     <!-- Centro de Noticias -->
     <url>
         <loc>https://www.eldesmarquedelfutbol.com/noticias.html</loc>
-        <lastmod>2026-12-04</lastmod>
+        <lastmod>2026-12-05</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.9</priority>
+    </url>
+
+    <!-- Nota Individual: Bucaramanga vs. Millonarios -->
+    <url>
+        <loc>https://www.eldesmarquedelfutbol.com/noticias/bucaramanga-vs-millonarios-en-vivo-fecha-5-cuadrangulares-2026.html</loc>
+        <lastmod>2026-12-05</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- Nota Individual: Cali vs. América -->
+    <url>
+        <loc>https://www.eldesmarquedelfutbol.com/noticias/cali-vs-america-en-vivo-fecha-5-cuadrangulares-2026.html</loc>
+        <lastmod>2026-12-05</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
     </url>
 
     <!-- Tabla de Posiciones -->
     <url>
         <loc>https://www.eldesmarquedelfutbol.com/posiciones.html</loc>
-        <lastmod>2026-12-04</lastmod>
+        <lastmod>2026-12-05</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.9</priority>
     </url>
@@ -27,7 +43,7 @@
     <!-- Calendario -->
     <url>
         <loc>https://www.eldesmarquedelfutbol.com/calendario.html</loc>
-        <lastmod>2026-12-04</lastmod>
+        <lastmod>2026-12-05</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.9</priority>
     </url>
