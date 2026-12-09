@@ -2,6 +2,45 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 
+    <!-- Noticia Individual: Santa Fe vs. Independiente Medellín EN VIVO (Fecha 6 Grupo A) -->
+    <url>
+        <loc>https://eldesmarquedelfutbol.com/noticias/santa-fe-vs-medellin-en-vivo-fecha-6-cuadrangulares-2026.html</loc>
+        <news:news>
+            <news:publication>
+                <news:name>El Desmarque del Fútbol</news:name>
+                <news:language>es</news:language>
+            </news:publication>
+            <news:publication_date>2026-12-09T10:56:00-05:00</news:publication_date>
+            <news:title>Santa Fe vs. Medellín en El Campín: todo o nada por el segundo cupo a la final de la Liga BetPlay II-2026</news:title>
+        </news:news>
+    </url>
+
+    <!-- Definición del Grupo A hoy en El Campín -->
+    <url>
+        <loc>https://eldesmarquedelfutbol.com/noticias.html</loc>
+        <news:news>
+            <news:publication>
+                <news:name>El Desmarque del Fútbol</news:name>
+                <news:language>es</news:language>
+            </news:publication>
+            <news:publication_date>2026-12-09T10:50:00-05:00</news:publication_date>
+            <news:title>Santa Fe vs. Medellín en El Campín: todo o nada por el segundo cupo a la final de la Liga BetPlay II-2026</news:title>
+        </news:news>
+    </url>
+
+    <!-- Cierre del Grupo B: Atlético Bucaramanga clasificado a la final -->
+    <url>
+        <loc>https://eldesmarquedelfutbol.com/noticias.html</loc>
+        <news:news>
+            <news:publication>
+                <news:name>El Desmarque del Fútbol</news:name>
+                <news:language>es</news:language>
+            </news:publication>
+            <news:publication_date>2026-12-09T08:30:00-05:00</news:publication_date>
+            <news:title>Atlético Bucaramanga venció 2-1 al América en Cali y clasificó a la gran final; Millonarios empató 2-2 con Cali</news:title>
+        </news:news>
+    </url>
+
     <!-- Noticia Individual: Millonarios FC vs. Deportivo Cali EN VIVO (Fecha 6 Grupo B) -->
     <url>
         <loc>https://eldesmarquedelfutbol.com/noticias/millonarios-vs-deportivo-cali-en-vivo-fecha-6-cuadrangulares-2026.html</loc>
@@ -12,58 +51,6 @@
             </news:publication>
             <news:publication_date>2026-12-08T00:05:00-05:00</news:publication_date>
             <news:title>Millonarios FC vs. Deportivo Cali en El Campín: noche decisiva para cerrar el Grupo B</news:title>
-        </news:news>
-    </url>
-
-    <!-- Cierre del Grupo B y definición de finalistas (Fecha 6) -->
-    <url>
-        <loc>https://eldesmarquedelfutbol.com/noticias.html</loc>
-        <news:news>
-            <news:publication>
-                <news:name>El Desmarque del Fútbol</news:name>
-                <news:language>es</news:language>
-            </news:publication>
-            <news:publication_date>2026-12-07T23:55:00-05:00</news:publication_date>
-            <news:title>Final de infarto en el Grupo B: Millonarios, Bucaramanga y América llegan con vida a la Fecha 6 de este martes</news:title>
-        </news:news>
-    </url>
-
-    <!-- Balance del Grupo A tras la Fecha 5 -->
-    <url>
-        <loc>https://eldesmarquedelfutbol.com/noticias.html</loc>
-        <news:news>
-            <news:publication>
-                <news:name>El Desmarque del Fútbol</news:name>
-                <news:language>es</news:language>
-            </news:publication>
-            <news:publication_date>2026-12-07T22:30:00-05:00</news:publication_date>
-            <news:title>Medellín y Santa Fe se jugarán el cupo a la final en el Grupo A tras los resultados de la Fecha 5</news:title>
-        </news:news>
-    </url>
-
-    <!-- Noticia Individual: Cali vs. América (Fecha 5 Grupo B) -->
-    <url>
-        <loc>https://eldesmarquedelfutbol.com/noticias/cali-vs-america-en-vivo-fecha-5-cuadrangulares-2026.html</loc>
-        <news:news>
-            <news:publication>
-                <news:name>El Desmarque del Fútbol</news:name>
-                <news:language>es</news:language>
-            </news:publication>
-            <news:publication_date>2026-12-04T20:58:00-05:00</news:publication_date>
-            <news:title>Cali vs. América EN VIVO: hora, previa y cómo ver el clásico de la Fecha 5</news:title>
-        </news:news>
-    </url>
-
-    <!-- Noticia Individual: Bucaramanga vs. Millonarios (Fecha 5 Grupo B) -->
-    <url>
-        <loc>https://eldesmarquedelfutbol.com/noticias/bucaramanga-vs-millonarios-en-vivo-fecha-5-cuadrangulares-2026.html</loc>
-        <news:news>
-            <news:publication>
-                <news:name>El Desmarque del Fútbol</news:name>
-                <news:language>es</news:language>
-            </news:publication>
-            <news:publication_date>2026-12-04T20:12:00-05:00</news:publication_date>
-            <news:title>Bucaramanga vs. Millonarios EN VIVO: hora, previa y cómo ver la Fecha 5 de cuadrangulares</news:title>
         </news:news>
     </url>
 
