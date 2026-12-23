@@ -2,6 +2,45 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 
+    <!-- Noticia Individual: Franco Fagúndez (Santa Fe vs. Atlético Nacional) -->
+    <url>
+        <loc>https://eldesmarquedelfutbol.com/noticias/franco-fagundez-santa-fe-atletico-nacional-fichaje-2027.html</loc>
+        <news:news>
+            <news:publication>
+                <news:name>El Desmarque del Fútbol</news:name>
+                <news:language>es</news:language>
+            </news:publication>
+            <news:publication_date>2026-12-22T18:50:00-05:00</news:publication_date>
+            <news:title>Franco Fagúndez: Santa Fe no se rinde para retenerlo, pero Atlético Nacional entra en la puja</news:title>
+        </news:news>
+    </url>
+
+    <!-- Noticia Individual: Calendario Liga BetPlay 2027-I, Fecha 1 y Clásicos -->
+    <url>
+        <loc>https://eldesmarquedelfutbol.com/noticias/calendario-completo-liga-betplay-2027-fecha-1-y-clasicos.html</loc>
+        <news:news>
+            <news:publication>
+                <news:name>El Desmarque del Fútbol</news:name>
+                <news:language>es</news:language>
+            </news:publication>
+            <news:publication_date>2026-12-22T18:35:00-05:00</news:publication_date>
+            <news:title>Calendario Liga BetPlay 2027-I: así quedó la Fecha 1, vuelve la jornada de clásicos y fechas de la Superliga</news:title>
+        </news:news>
+    </url>
+
+    <!-- Noticia Individual: Salida de David Mackalister Silva de Millonarios -->
+    <url>
+        <loc>https://eldesmarquedelfutbol.com/noticias/david-mackalister-silva-se-va-de-millonarios.html</loc>
+        <news:news>
+            <news:publication>
+                <news:name>El Desmarque del Fútbol</news:name>
+                <news:language>es</news:language>
+            </news:publication>
+            <news:publication_date>2026-12-22T18:00:00-05:00</news:publication_date>
+            <news:title>David Mackalister Silva se va de Millonarios: fin de una era para el capitán albiazul</news:title>
+        </news:news>
+    </url>
+
     <!-- Noticia Individual: Santa Fe vs. Independiente Medellín EN VIVO (Fecha 6 Grupo A) -->
     <url>
         <loc>https://eldesmarquedelfutbol.com/noticias/santa-fe-vs-medellin-en-vivo-fecha-6-cuadrangulares-2026.html</loc>
