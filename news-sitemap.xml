@@ -2,6 +2,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 
+    <!-- Cobertura EN VIVO: Mercado de Fichajes Liga BetPlay 2027 -->
+    <url>
+        <loc>https://eldesmarquedelfutbol.com/noticias/mercado-fichajes-liga-betplay-2027-en-vivo.html</loc>
+        <news:news>
+            <news:publication>
+                <news:name>El Desmarque del Fútbol</news:name>
+                <news:language>es</news:language>
+            </news:publication>
+            <news:publication_date>2026-12-25T13:44:00-05:00</news:publication_date>
+            <news:title>Mercado de fichajes de la Liga BetPlay - EN VIVO: minuto a minuto del fútbol colombiano</news:title>
+        </news:news>
+    </url>
+
     <!-- Noticia Individual: Franco Fagúndez (Santa Fe vs. Atlético Nacional) -->
     <url>
         <loc>https://eldesmarquedelfutbol.com/noticias/franco-fagundez-santa-fe-atletico-nacional-fichaje-2027.html</loc>
@@ -38,58 +51,6 @@
             </news:publication>
             <news:publication_date>2026-12-22T18:00:00-05:00</news:publication_date>
             <news:title>David Mackalister Silva se va de Millonarios: fin de una era para el capitán albiazul</news:title>
-        </news:news>
-    </url>
-
-    <!-- Noticia Individual: Santa Fe vs. Independiente Medellín EN VIVO (Fecha 6 Grupo A) -->
-    <url>
-        <loc>https://eldesmarquedelfutbol.com/noticias/santa-fe-vs-medellin-en-vivo-fecha-6-cuadrangulares-2026.html</loc>
-        <news:news>
-            <news:publication>
-                <news:name>El Desmarque del Fútbol</news:name>
-                <news:language>es</news:language>
-            </news:publication>
-            <news:publication_date>2026-12-09T10:56:00-05:00</news:publication_date>
-            <news:title>Santa Fe vs. Medellín en El Campín: todo o nada por el segundo cupo a la final de la Liga BetPlay II-2026</news:title>
-        </news:news>
-    </url>
-
-    <!-- Definición del Grupo A hoy en El Campín -->
-    <url>
-        <loc>https://eldesmarquedelfutbol.com/noticias.html</loc>
-        <news:news>
-            <news:publication>
-                <news:name>El Desmarque del Fútbol</news:name>
-                <news:language>es</news:language>
-            </news:publication>
-            <news:publication_date>2026-12-09T10:50:00-05:00</news:publication_date>
-            <news:title>Santa Fe vs. Medellín en El Campín: todo o nada por el segundo cupo a la final de la Liga BetPlay II-2026</news:title>
-        </news:news>
-    </url>
-
-    <!-- Cierre del Grupo B: Atlético Bucaramanga clasificado a la final -->
-    <url>
-        <loc>https://eldesmarquedelfutbol.com/noticias.html</loc>
-        <news:news>
-            <news:publication>
-                <news:name>El Desmarque del Fútbol</news:name>
-                <news:language>es</news:language>
-            </news:publication>
-            <news:publication_date>2026-12-09T08:30:00-05:00</news:publication_date>
-            <news:title>Atlético Bucaramanga venció 2-1 al América en Cali y clasificó a la gran final; Millonarios empató 2-2 con Cali</news:title>
-        </news:news>
-    </url>
-
-    <!-- Noticia Individual: Millonarios FC vs. Deportivo Cali EN VIVO (Fecha 6 Grupo B) -->
-    <url>
-        <loc>https://eldesmarquedelfutbol.com/noticias/millonarios-vs-deportivo-cali-en-vivo-fecha-6-cuadrangulares-2026.html</loc>
-        <news:news>
-            <news:publication>
-                <news:name>El Desmarque del Fútbol</news:name>
-                <news:language>es</news:language>
-            </news:publication>
-            <news:publication_date>2026-12-08T00:05:00-05:00</news:publication_date>
-            <news:title>Millonarios FC vs. Deportivo Cali en El Campín: noche decisiva para cerrar el Grupo B</news:title>
         </news:news>
     </url>
 
